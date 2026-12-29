@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$Upstream = 'username/ScoopConfig:main'
+    [String]$Upstream = 'fidon/ScoopConfig:main'
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }

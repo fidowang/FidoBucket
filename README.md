@@ -12,7 +12,7 @@
 ## 使用
 
 ```powershell
-scoop bucket add scoopconfig https://github.com/<你的GitHub用户名>/ScoopConfig
+scoop bucket add scoopconfig https://github.com/fidon/ScoopConfig
 scoop install scoopconfig/daozai
 scoop install scoopconfig/sollin-v3
 ```
