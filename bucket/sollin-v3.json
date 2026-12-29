@@ -1,0 +1,39 @@
+{
+    "version": "3.2.0+30",
+    "description": "Sollin Music PC V3（Lyra 桌面音乐播放器）",
+    "homepage": "https://github.com/Ryderwe/Sollin-Music-PC-V3",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Ryderwe/Sollin-Music-PC-V3/releases/download/v3.2.0%2B30/Sollin.V3-3.2.0-win-x64-setup.exe#/dl.7z",
+            "hash": "9e641ac569cdad43bb91bd244eaa821c9f037c7548bfb8ed199279cd3130be64"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Recurse -Force -ErrorAction Ignore"
+        ]
+    },
+    "shortcuts": [
+        [
+            "Sollin V3.exe",
+            "Sollin V3"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Ryderwe/Sollin-Music-PC-V3",
+        "regex": "v([\\d.]+\\+\\d+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ryderwe/Sollin-Music-PC-V3/releases/download/v$version/Sollin.V3-$matchHead-win-x64-setup.exe#/dl.7z",
+                "hash": {
+                    "url": "https://api.github.com/repos/Ryderwe/Sollin-Music-PC-V3/releases/tags/v$version",
+                    "jsonpath": "$.assets[?(@.name=='Sollin.V3-$matchHead-win-x64-setup.exe')].digest"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "version": "0.6.81",
+    "description": "免费开源的 Windows 桌面灵动岛（岛仔）",
+    "homepage": "https://github.com/Renly1994/xiaotang-daozai",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v0.6.81/Daozai-v0.6.81-windows-x64.zip",
+            "hash": "cf7000322ffdcd308b2e1b897273ac545f868015deb69192e5ab83ef4193f2c1",
+            "extract_dir": "Daozai-v0.6.81-windows-x64"
+        }
+    },
+    "bin": [
+        "daozai.exe",
+        "daozai-codex-adapter.exe"
+    ],
+    "shortcuts": [
+        [
+            "daozai.exe",
+            "岛仔"
+        ],
+        [
+            "daozai.exe",
+            "岛仔设置",
+            "--settings"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v$version/Daozai-v$version-windows-x64.zip",
+                "extract_dir": "Daozai-v$version-windows-x64"
+            }
+        }
+    }
+}
