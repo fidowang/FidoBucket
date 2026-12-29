@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$Upstream = '<你的GitHub用户名>/ScoopConfig:main'
+    [String]$Upstream = 'username/ScoopConfig:main'
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
