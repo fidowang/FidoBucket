@@ -1,4 +1,4 @@
-# ScoopConfig
+# FidoBucket
 
 个人 Scoop bucket，收录未进入官方 bucket 的 Windows 软件。
 
@@ -12,9 +12,9 @@
 ## 使用
 
 ```powershell
-scoop bucket add scoopconfig https://github.com/fidon/ScoopConfig
-scoop install scoopconfig/daozai
-scoop install scoopconfig/sollin-v3
+scoop bucket add fidobucket https://github.com/fidon/FidoBucket
+scoop install fidobucket/daozai
+scoop install fidobucket/sollin-v3
 ```
 
 更新软件：
@@ -28,7 +28,7 @@ scoop update daozai sollin-v3
 
 ```powershell
 scoop uninstall daozai sollin-v3
-scoop bucket rm scoopconfig
+scoop bucket rm fidobucket
 ```
 
 ## 维护
