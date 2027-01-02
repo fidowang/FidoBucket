@@ -6,13 +6,13 @@
 
 | 名称 | 版本 | 说明 |
 | --- | --- | --- |
-| `daozai` | 0.6.81 | [岛仔 Daozai](https://github.com/Renly1994/xiaotang-daozai)，免费开源的 Windows 桌面灵动岛 |
+| `daozai` | 0.6.83 | [岛仔 Daozai](https://github.com/Renly1994/xiaotang-daozai)，免费开源的 Windows 桌面灵动岛 |
 | `sollin-v3` | 3.2.0+30 | [Sollin Music PC V3](https://github.com/Ryderwe/Sollin-Music-PC-V3)（Lyra），桌面音乐播放器 |
 
 ## 使用
 
 ```powershell
-scoop bucket add fidobucket https://github.com/fidon/FidoBucket
+scoop bucket add fidobucket https://github.com/fidowang/FidoBucket
 scoop install fidobucket/daozai
 scoop install fidobucket/sollin-v3
 ```

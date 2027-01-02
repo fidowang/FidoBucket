@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$Upstream = 'fidon/FidoBucket:main'
+    [String]$Upstream = 'fidowang/FidoBucket:main'
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
